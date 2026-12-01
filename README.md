@@ -4,7 +4,7 @@ An apples-to-apples comparative benchmark of **supervised Non-Negative Matrix Fa
 
 > **Associated Paper:** *Link forthcoming (to be updated upon publication).*
 
-![Supervised NMF Architecture Flowchart](benchmarks/figures/architecture_flowchart.png)
+![Supervised NMF Architecture Flowchart](benchmarks/figures/architecture_flowchart_2.png)
 
 ---
 
